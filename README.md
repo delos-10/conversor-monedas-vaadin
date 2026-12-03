@@ -2,6 +2,12 @@
 
 Proyecto integrador del **Grupo 4** desarrollado en **Java**, **Spring Boot** y **Vaadin** que convierte cantidades exactas entre **14 divisas internacionales** (182 combinaciones directas usando el USD como moneda puente) con historial filtrable en tiempo real.
 
+## Video de Sustentación
+
+▶️ **[Ver video de sustentación — Grupo 4](https://youtu.be/N1xPrKtMLzM)**
+
+---
+
 ## Integrantes — Grupo 4
 
 - **Juan De Los Rios**
@@ -62,3 +68,10 @@ Desde la carpeta raíz del proyecto (`app`):
 ```
 
 Al finalizar el arranque, abre **http://localhost:8080** en tu navegador.
+
+---
+
+## Captura del proyecto
+
+<img width="2880" height="1612" alt="image" src="https://github.com/user-attachments/assets/7c32de9e-3945-416e-b9b6-9a14848bb41a" />
+
