@@ -1,0 +1,46 @@
+.main-view {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.app-title {
+    margin: 0;
+    font-size: 1.9rem;
+}
+
+.app-subtitle {
+    margin: 0.25rem 0 0 0;
+    opacity: 0.75;
+}
+
+.card-panel {
+    border-radius: 12px;
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    background-color: rgba(128, 128, 128, 0.04);
+}
+
+.converter-row {
+    flex-wrap: wrap;
+}
+
+.result-box {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 1rem 1.25rem;
+    border-radius: 10px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    background-color: rgba(59, 130, 246, 0.08);
+}
+
+.result-main {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.result-rate {
+    font-size: 0.92rem;
+    opacity: 0.85;
+}
